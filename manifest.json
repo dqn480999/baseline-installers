@@ -1,0 +1,132 @@
+{
+  "release": "catalog-2026-12-04",
+  "base": "https://github.com/dqn480999/baseline-installers/releases/latest/download/",
+  "files": [
+    {
+      "name": "Steam",
+      "file": "SteamSetup.exe",
+      "size": 2380800,
+      "sha256": "7d3654531c32d941b8cae81c4137fc542172bfa9635f169cb392f245a0a12bcb",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/SteamSetup.exe"
+    },
+    {
+      "name": "Discord",
+      "file": "DiscordSetup.exe",
+      "size": 163664824,
+      "sha256": "1aa17df33192b0fe38d6d7c20873ae568c1af624bc4e7591d1f2600c7ca620a0",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/DiscordSetup.exe"
+    },
+    {
+      "name": "Telegram",
+      "file": "TelegramSetup.exe",
+      "size": 70245888,
+      "sha256": "11e4df4e5efbaa05808f755be15717d22c8c09551bb270ed31d8a87dd2982336",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/TelegramSetup.exe"
+    },
+    {
+      "name": "7-Zip",
+      "file": "7zip-x64.exe",
+      "size": 1659704,
+      "sha256": "9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/7zip-x64.exe"
+    },
+    {
+      "name": "WinRAR",
+      "file": "WinRARSetup.exe",
+      "size": 3849112,
+      "sha256": "f435b24d4c2c5342c4f7c0143ef358f0f425b7b8a0972dd34d9dcf94789e9c4d",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/WinRARSetup.exe"
+    },
+    {
+      "name": "VLC",
+      "file": "VLCSetup.exe",
+      "size": 46269360,
+      "sha256": "d711e1e1fe52052748c39080c7dce63f6b7e4c315efedf1774a3f1957b782ff3",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/VLCSetup.exe"
+    },
+    {
+      "name": "Firefox",
+      "file": "FirefoxSetup.exe",
+      "size": 96453600,
+      "sha256": "49a1848f084113096369bb5ad24747a0adbc1aedc308218fd3b0af29349849c2",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/FirefoxSetup.exe"
+    },
+    {
+      "name": "Chrome",
+      "file": "ChromeStandaloneSetup64.exe",
+      "size": 174348720,
+      "sha256": "e4b3b677fcd2bb7535310fcfa7d020c2c27ebe2c5786d7716bf44b985b22533e",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/ChromeStandaloneSetup64.exe"
+    },
+    {
+      "name": "Git",
+      "file": "GitSetup.exe",
+      "size": 75244576,
+      "sha256": "4666c08263a3d9e2b2631cc27a4b4b4fac67ce9815470b8fe10219dc09bd8b1f",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/GitSetup.exe"
+    },
+    {
+      "name": "Visual Studio Code",
+      "file": "VSCodeSetup.exe",
+      "size": 283018928,
+      "sha256": "1fcc038f6d6828ff944fa41d81b16e576a13515a2bbda865fc36fcb1cce22bca",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/VSCodeSetup.exe"
+    },
+    {
+      "name": "Notepad++",
+      "file": "NotepadPlusPlusSetup.exe",
+      "size": 7048536,
+      "sha256": "ce3267f5c4e7e42f847e00f4b20234da6150647203033cdde34a69593efc3152",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/NotepadPlusPlusSetup.exe"
+    },
+    {
+      "name": "OBS Studio",
+      "file": "OBSSetup.exe",
+      "size": 193809816,
+      "sha256": "700be33c01468c2a1e43820bbcc49ba914f570f0f82250022bb680fba43b2a67",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/OBSSetup.exe"
+    },
+    {
+      "name": "Spotify",
+      "file": "SpotifySetup.exe",
+      "size": 1037800,
+      "sha256": "cc79d1c82e8f70f00a1fba22d4f30c9a282535033204636ae57362813479543e",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/SpotifySetup.exe"
+    },
+    {
+      "name": "PowerToys",
+      "file": "PowerToysSetup.exe",
+      "size": 304273568,
+      "sha256": "7ec1e8a10b32f663cb665eee0ecacebefad06e45ec332ad77846e67dd298ac28",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/PowerToysSetup.exe"
+    },
+    {
+      "name": "ShareX",
+      "file": "ShareXSetup.exe",
+      "size": 168213936,
+      "sha256": "0ac699fde6d29c53ec135864509a7b802fa2e9004484f34165095e5a744d4c0f",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/ShareXSetup.exe"
+    },
+    {
+      "name": "qBittorrent",
+      "file": "qBittorrentSetup.exe",
+      "size": 50030660,
+      "sha256": "aff5b3bdc00d6e5773d6099ba30f9696dd3dfd1669ab0f64ce5c4e7168486436",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/qBittorrentSetup.exe"
+    },
+    {
+      "name": "HWiNFO",
+      "file": "HWiNFO-x64.exe",
+      "size": 21298552,
+      "sha256": "a91126cf6bdba645da00b95be7ca54157666391798042bb2037bc23bffe791f9",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/HWiNFO-x64.exe"
+    },
+    {
+      "name": "CrystalDiskInfo",
+      "file": "CrystalDiskInfo.zip",
+      "size": 8550138,
+      "sha256": "1a4cb60b54f721acd878046fd248e911718662450ec843c717d2608a7b5ce4d7",
+      "url": "https://github.com/dqn480999/baseline-installers/releases/latest/download/CrystalDiskInfo.zip"
+    }
+  ]
+}
